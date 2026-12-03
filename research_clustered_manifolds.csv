@@ -1,0 +1,10 @@
+Total Return [%],CAGR [%],Sharpe,Sortino,Max DD [%],Window,Strategy
+75.02,19.91,0.97,1.31,-16.25,2021-2024 (In-Sample),Multi-Cluster Manifold (Optimized)
+62.72,17.11,0.86,1.16,-17.51,2021-2024 (In-Sample),Singular 10D Manifold
+60.34,16.55,0.85,1.14,-19.18,2021-2024 (In-Sample),Equal-Weight B&H
+50.16,23.71,1.29,1.64,-18.44,2025-2026 (Out-of-Sample),Multi-Cluster Manifold (Optimized)
+53.55,25.16,1.36,1.71,-18.61,2025-2026 (Out-of-Sample),Singular 10D Manifold
+41.61,19.97,1.14,1.4,-18.23,2025-2026 (Out-of-Sample),Equal-Weight B&H
+160.65,21.13,1.07,1.41,-18.98,Full 5-Year (2021-2026),Multi-Cluster Manifold (Optimized)
+149.82,20.11,1.03,1.35,-19.05,Full 5-Year (2021-2026),Singular 10D Manifold
+127.35,17.87,0.95,1.23,-19.18,Full 5-Year (2021-2026),Equal-Weight B&H

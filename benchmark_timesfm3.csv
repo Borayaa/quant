@@ -1,0 +1,4 @@
+Strategy,Total Return [%],CAGR [%],Sharpe,Sortino,Max DD [%]
+10D Geometric Manifold (Monthly),53.55,25.16,1.36,1.71,-18.61
+Baseline Equal-Weight B&H,41.61,19.97,1.14,1.4,-18.23
+TimesFM 3.0 Zero-Shot (Top-10 Monthly),30.67,15.02,0.72,0.91,-21.74

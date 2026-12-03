@@ -1,0 +1,7 @@
+Strategy / ETF,Total Return [%],CAGR [%],Sharpe,Sortino,Max DD [%],Context,Horizon,TopN,ZNorm,SymAvg,RiskAdj
+"TimesFM 3.0 Optimized (C=64, H=21, Top15, RiskAdj)",183.96,23.23,1.07,1.44,-21.62,64.0,21.0,15.0,True,True,True
+10D Geometric Manifold (Monthly),149.82,20.11,1.03,1.35,-19.05,,,,,,
+Halal-Buffet (Equal-Weight B&H),127.58,17.89,0.95,1.23,-19.18,,,,,,
+SPUS,78.6,12.31,0.68,0.98,-28.22,,,,,,
+SPY,73.94,11.72,0.72,1.0,-24.5,,,,,,
+HLAL,71.77,11.44,0.68,0.96,-23.18,,,,,,

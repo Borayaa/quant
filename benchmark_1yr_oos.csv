@@ -1,0 +1,11 @@
+Total Return [%],CAGR [%],Sharpe,Sortino,Max DD [%],Strategy / ETF
+25.55,25.65,1.64,2.22,-12.6,Singular 10D Geometric Manifold
+25.15,25.25,1.56,2.07,-12.44,"Multi-Cluster Manifold (K=3, Outlier-Cleaned)"
+24.61,24.7,1.57,2.15,-12.69,"Multi-Cluster Manifold (K=3, Uncleaned)"
+20.65,20.72,1.01,1.28,-12.22,TimesFM 3.0 Optimized (Top-15)
+18.82,18.89,0.81,0.97,-15.68,TimeRSI-1.5 Optimized (4Yr Train -> 1Yr OOS)
+16.82,16.88,1.17,1.52,-12.86,Halal-Buffet (Equal-Weight B&H)
+8.93,8.96,0.55,0.76,-17.77,HLAL
+8.9,8.93,0.65,0.89,-11.46,SPY
+8.11,8.14,0.51,0.71,-15.55,SPUS
+6.11,6.13,0.45,0.63,-16.13,"Halal-Buffet (Market-Cap Weighted, S&P500-style)"
